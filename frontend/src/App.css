@@ -1,0 +1,139 @@
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+}
+
+.app-header {
+  background: white;
+  color: black;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.icon-btn {
+  background-color: black;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  transition: all 0.2s;
+}
+
+.icon-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #666;
+}
+
+.icon-btn:hover:not(:disabled) {
+  background-color: #333;
+  transform: translateY(-1px);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: black;
+}
+
+
+.flow-container {
+  flex: 1;
+  width: 100%;
+  height: calc(100vh - 72px);
+}
+
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: white;
+}
+
+.loading-spinner {
+  font-size: 18px;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+/* React Flow customizations */
+.react-flow__node-personNode {
+  background: transparent;
+}
+
+.react-flow__edge-path {
+  stroke-width: 2;
+}
+
+.react-flow__minimap {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+}
+
+.react-flow__controls {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.react-flow__controls-button {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.react-flow__controls-button:hover {
+  background-color: #f7fafc;
+}
+
+/* Update Summary Modal */
+.update-summary {
+  padding: 20px 0;
+}
+
+.changes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.change-section h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.change-section ul {
+  margin: 0;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.change-section li {
+  margin: 5px 0;
+  color: #4a5568;
+  font-size: 14px;
+}
+
